@@ -1,8 +1,8 @@
-# Массовые реакции Telegram в TeleGain
+# Массовые реакции Telegram в TeleTraff
 
 Модуль расставляет реакции в ваших целях: проходит по уже опубликованным сообщениям либо держит цели под наблюдением и реагирует на новые по мере появления.
 
-**[Полное руководство →](https://telegain-guides.github.io/modules/reactions/)**  ·  **[Официальная страница модуля →](https://telegain.net/ru/modules/mass-reactions)**
+**[Полное руководство →](https://teletraff-guides.github.io/modules/reactions/)**  ·  **[Официальная страница модуля →](https://teletraff.com/ru/modules/mass-reactions)**
 
 ---
 
@@ -45,18 +45,18 @@
 
 ## Связанные модули
 
-- [Просмотр историй](https://github.com/telegain-guides/telegram-story-views-telegain)
-- [Нейрокомментинг](https://github.com/telegain-guides/telegram-neurocommenting-telegain)
-- [Прогрев аккаунтов](https://github.com/telegain-guides/telegram-account-warmup-telegain)
+- [Просмотр историй](https://github.com/teletraff-guides/telegram-story-views-teletraff)
+- [Нейрокомментинг](https://github.com/teletraff-guides/telegram-neurocommenting-teletraff)
+- [Прогрев аккаунтов](https://github.com/teletraff-guides/telegram-account-warmup-teletraff)
 
 ## Документация
 
-- [Полное руководство по модулю](https://telegain-guides.github.io/modules/reactions/)
-- [Каталог всех модулей](https://telegain-guides.github.io/modules/)
-- [Диагностика запусков](https://telegain-guides.github.io/troubleshooting/)
-- [Ответственное использование](https://telegain-guides.github.io/responsible-use/)
+- [Полное руководство по модулю](https://teletraff-guides.github.io/modules/reactions/)
+- [Каталог всех модулей](https://teletraff-guides.github.io/modules/)
+- [Диагностика запусков](https://teletraff-guides.github.io/troubleshooting/)
+- [Ответственное использование](https://teletraff-guides.github.io/responsible-use/)
 
 ---
 
-TeleGain — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
+TeleTraff (ТелеТрафф) — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
 и не является официальным продуктом мессенджера. Telegram — товарный знак своего правообладателя.

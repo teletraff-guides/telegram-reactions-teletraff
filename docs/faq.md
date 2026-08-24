@@ -12,4 +12,4 @@
 **Что делает вступление в цель?**  
 Аккаунт вступит, если Telegram иначе не принимает реакцию.
 
-Остальные вопросы — в [общем FAQ](https://telegain-guides.github.io/faq/) и [полном руководстве](https://telegain-guides.github.io/modules/reactions/).
+Остальные вопросы — в [общем FAQ](https://teletraff-guides.github.io/faq/) и [полном руководстве](https://teletraff-guides.github.io/modules/reactions/).
